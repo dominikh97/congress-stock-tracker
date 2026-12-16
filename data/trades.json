@@ -74968,5 +74968,20 @@
     "disclosed": "2026-12-11",
     "asset": "1635 Chestnut Street",
     "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+  },
+  {
+    "id": "senate_8025fb1f-7af2-4781-8bfc-4e6baa319996_t0",
+    "member": "A. Mitchell",
+    "chamber": "senate",
+    "ticker": "WFC",
+    "company": "Wells Fargo & Company Common Stock",
+    "trade_type": "Buy",
+    "amount": "$15,001 - $50,000",
+    "amount_low": 15001,
+    "amount_high": 50000,
+    "tx_date": "2026-12-01",
+    "disclosed": "2026-12-15",
+    "asset": "Wells Fargo & Company Common Stock",
+    "link": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
   }
 ]
