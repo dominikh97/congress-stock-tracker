@@ -76348,5 +76348,20 @@
     "disclosed": "2026-12-15",
     "asset": "Supernus, Inc. - Common Stock",
     "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+  },
+  {
+    "id": "senate_2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b_t0",
+    "member": "Alan Armstrong",
+    "chamber": "senate",
+    "ticker": null,
+    "company": "Florida State Transportation Revenue Bond\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5.0% Matures: 2035-07-01",
+    "trade_type": "Buy",
+    "amount": "$15,001 - $50,000",
+    "amount_low": 15001,
+    "amount_high": 50000,
+    "tx_date": "2026-11-25",
+    "disclosed": "2026-12-15",
+    "asset": "Florida State Transportation Revenue Bond\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5.0% Matures: 2035-07-01",
+    "link": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/"
   }
 ]
