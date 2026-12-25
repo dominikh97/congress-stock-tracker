@@ -63378,7 +63378,7 @@
     "id": "senate_8f97b859-75e2-4739-8392-d375744aea97_t18",
     "member": "Alan Armstrong",
     "chamber": "senate",
-    "ticker": "WEJTY",
+    "ticker": "WEBJF",
     "company": "WBD",
     "trade_type": "Sell",
     "amount": "$1,001 - $15,000",
@@ -138793,5 +138793,20 @@
     "disclosed": "2026-12-22",
     "asset": "Williams Companies, Inc.",
     "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+  },
+  {
+    "id": "house_20038106_t0",
+    "member": "Dwight Evans",
+    "chamber": "house",
+    "ticker": "NVDA",
+    "company": "NVIDIA Corporation",
+    "trade_type": "Sell",
+    "amount": "$1,001 - $15,000",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "tx_date": "2026-12-11",
+    "disclosed": "2026-12-23",
+    "asset": "NVIDIA Corporation - Common Stock",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
   }
 ]
