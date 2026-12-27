@@ -138808,5 +138808,35 @@
     "disclosed": "2026-12-23",
     "asset": "NVIDIA Corporation - Common Stock",
     "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+  },
+  {
+    "id": "house_9116452_t0",
+    "member": "David Kustoff",
+    "chamber": "house",
+    "ticker": "HD",
+    "company": "Home Depot",
+    "trade_type": "Sell",
+    "amount": "$1,001 - $15,000",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "tx_date": "2026-11-27",
+    "disclosed": "2026-12-16",
+    "asset": "Home Depot",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf"
+  },
+  {
+    "id": "house_9116452_t1",
+    "member": "David Kustoff",
+    "chamber": "house",
+    "ticker": "NFLX",
+    "company": "Netflix",
+    "trade_type": "Sell",
+    "amount": "$1,001 - $15,000",
+    "amount_low": 1001,
+    "amount_high": 15000,
+    "tx_date": "2026-11-27",
+    "disclosed": "2026-12-16",
+    "asset": "Netflix",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf"
   }
 ]
